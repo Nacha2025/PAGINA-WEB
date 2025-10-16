@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagen Search - Descubre Imágenes Hermosas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header con búsqueda -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>📸 Imagen Search</h1>
+            </div>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Buscar hermosas imágenes..."
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn" class="search-btn">
+                        🔍 Buscar
+                    </button>
+                </div>
+                
+                <div class="search-suggestions">
+                    <span class="suggestion-tag" data-search="nature">🌿 Naturaleza</span>
+                    <span class="suggestion-tag" data-search="animals">🐾 Animales</span>
+                    <span class="suggestion-tag" data-search="architecture">🏛️ Arquitectura</span>
+                    <span class="suggestion-tag" data-search="food">🍎 Comida</span>
+                    <span class="suggestion-tag" data-search="travel">✈️ Viajes</span>
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <button id="randomBtn" class="header-btn">
+                    🎲 Aleatoria
+                </button>
+                <button id="dailyBtn" class="header-btn">
+                    📅 Del Día
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <div class="content-container">
+            
+            <!-- Área de imagen principal -->
+            <div class="image-section">
+                <div class="image-display">
+                    <div class="loading" id="loading">
+                        <div class="spinner"></div>
+                        <p>Cargando imagen hermosa...</p>
+                    </div>
+                    
+                    <div class="image-container" id="imageContainer">
+                        <!-- Imagen se carga aquí dinámicamente -->
+                    </div>
+                </div>
+                
+                <!-- Información de la imagen -->
+                <div class="image-info">
+                    <div class="image-meta">
+                        <h2 id="imageTitle">Imagen del Día</h2>
+                        <p id="imageDescription">Descubre la belleza en cada pixel</p>
+                        <div class="image-stats">
+                            <span id="imageDimensions">800 x 600</span>
+                            <span id="imageSize">~120 KB</span>
+                            <span id="currentDate"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Acciones de imagen -->
+                    <div class="image-actions">
+                        <button id="downloadBtn" class="action-btn download-btn">
+                            ⬇️ Descargar
+                        </button>
+                        <button id="shareBtn" class="action-btn share-btn">
+                            📤 Compartir
+                        </button>
+                        <button id="favoriteBtn" class="action-btn favorite-btn">
+                            ❤️ Me Gusta
+                        </button>
+                        <button id="newImageBtn" class="action-btn refresh-btn">
+                            🔄 Nueva Imagen
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frase inspiracional -->
+            <div class="quote-section">
+                <blockquote id="dailyQuote" class="inspirational-quote">
+                    "Cargando frase inspiradora..."
+                </blockquote>
+                <cite class="quote-source">- Inspiración Diaria</cite>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>✨ Descubre la belleza del mundo a través de imágenes inspiradoras ✨</p>
+            <div class="footer-stats">
+                <span>📊 <span id="totalImages">20</span> imágenes disponibles</span>
+                <span>💬 <span id="totalQuotes">60</span> frases inspiradoras</span>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
